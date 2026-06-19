@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2020諾貝爾生醫獎_C型肝炎病毒｜臺北市麗山高中生物科林獻升老師製作</title>
+  <style>
+    :root {
+      --ink: #18212f;
+      --muted: #586575;
+      --paper: #fffaf3;
+      --surface: #ffffff;
+      --line: #e7dccb;
+      --blood: #9d2535;
+      --teal: #147f7b;
+      --gold: #d99a25;
+      --blue: #335c9e;
+      --soft-red: #fff0ee;
+      --soft-teal: #eefaf8;
+      --soft-gold: #fff7e4;
+      --shadow: 0 18px 45px rgba(49, 37, 26, .11);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        linear-gradient(180deg, rgba(255,250,243,.96), rgba(246,250,249,.98) 52%, rgba(255,250,243,1)),
+        var(--paper);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Arial, sans-serif;
+      line-height: 1.75;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      padding: 12px clamp(18px, 4vw, 56px);
+      border-bottom: 1px solid rgba(157,37,53,.16);
+      background: rgba(255, 250, 243, .92);
+      backdrop-filter: blur(18px);
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+      font-weight: 800;
+      color: var(--blood);
+    }
+
+    .brand small {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .nav a {
+      padding: 7px 10px;
+      border-radius: 999px;
+      color: #334155;
+    }
+
+    .nav a:hover {
+      background: var(--soft-red);
+      color: var(--blood);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr);
+      gap: clamp(28px, 5vw, 58px);
+      align-items: center;
+      padding: clamp(42px, 7vw, 82px) clamp(18px, 5vw, 74px) clamp(32px, 5vw, 56px);
+      min-height: calc(100vh - 64px);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 18px;
+      padding: 7px 12px;
+      border: 1px solid rgba(20,127,123,.22);
+      border-radius: 999px;
+      background: var(--soft-teal);
+      color: var(--teal);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 900px;
+      color: #161f2c;
+      font-size: clamp(40px, 8vw, 88px);
+      line-height: 1.03;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      max-width: 760px;
+      margin: 24px 0 0;
+      color: #3f4d5b;
+      font-size: clamp(18px, 2.1vw, 23px);
+      font-weight: 600;
+    }
+
+    .subtitle strong {
+      color: var(--blood);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      font-weight: 850;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+    }
+
+    .button.primary {
+      background: var(--blood);
+      color: white;
+      box-shadow: 0 12px 26px rgba(157,37,53,.22);
+    }
+
+    .button.secondary {
+      border-color: rgba(20,127,123,.28);
+      background: white;
+      color: var(--teal);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-visual {
+      display: grid;
+      gap: 14px;
+    }
+
+    .poster {
+      overflow: hidden;
+      border: 1px solid rgba(157,37,53,.14);
+      border-radius: 8px;
+      background: white;
+      box-shadow: var(--shadow);
+    }
+
+    .poster img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .fact-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .fact {
+      min-height: 92px;
+      padding: 14px;
+      border: 1px solid rgba(24,33,47,.08);
+      border-radius: 8px;
+      background: rgba(255,255,255,.86);
+    }
+
+    .fact b {
+      display: block;
+      color: var(--blood);
+      font-size: 27px;
+      line-height: 1.1;
+    }
+
+    .fact span {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    main {
+      overflow: hidden;
+    }
+
+    section {
+      padding: clamp(44px, 7vw, 74px) clamp(18px, 5vw, 74px);
+      border-top: 1px solid rgba(157,37,53,.1);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 22px;
+      margin-bottom: 26px;
+    }
+
+    h2 {
+      margin: 0;
+      color: #1d2937;
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      max-width: 560px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+      font-weight: 650;
+    }
+
+    .concept-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .concept {
+      padding: 22px;
+      border: 1px solid rgba(24,33,47,.08);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: 0 10px 28px rgba(49, 37, 26, .06);
+    }
+
+    .concept:nth-child(2) {
+      background: var(--soft-teal);
+    }
+
+    .concept:nth-child(3) {
+      background: var(--soft-gold);
+    }
+
+    .concept:nth-child(4) {
+      background: #eef4ff;
+    }
+
+    .concept .num {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 14px;
+      border-radius: 999px;
+      background: var(--blood);
+      color: white;
+      font-weight: 900;
+    }
+
+    .concept h3,
+    .resource h3,
+    .question h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      line-height: 1.3;
+    }
+
+    .concept p,
+    .resource p,
+    .question p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .video-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    video {
+      width: 100%;
+      min-height: 260px;
+      border-radius: 8px;
+      background: #10151f;
+      box-shadow: var(--shadow);
+    }
+
+    .video-note {
+      padding: 24px;
+      border: 1px solid rgba(20,127,123,.16);
+      border-radius: 8px;
+      background: var(--soft-teal);
+    }
+
+    .video-note ul {
+      margin: 14px 0 0;
+      padding-left: 1.2em;
+      color: #415160;
+      font-weight: 650;
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0;
+      border: 1px solid rgba(24,33,47,.08);
+      border-radius: 8px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 12px 34px rgba(49,37,26,.07);
+    }
+
+    .step {
+      min-height: 230px;
+      padding: 20px;
+      border-right: 1px solid var(--line);
+    }
+
+    .step:last-child {
+      border-right: 0;
+    }
+
+    .step time {
+      color: var(--blood);
+      font-size: 24px;
+      font-weight: 900;
+    }
+
+    .step h3 {
+      margin: 12px 0 8px;
+      font-size: 19px;
+      line-height: 1.35;
+    }
+
+    .step p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .resource {
+      overflow: hidden;
+      border: 1px solid rgba(24,33,47,.08);
+      border-radius: 8px;
+      background: white;
+      box-shadow: 0 12px 32px rgba(49,37,26,.07);
+    }
+
+    .thumb {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #f0eee9;
+      border-bottom: 1px solid rgba(24,33,47,.08);
+    }
+
+    .resource-body {
+      padding: 18px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: #f5f7fb;
+      color: #405064;
+      font-size: 12px;
+      font-weight: 850;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .links a {
+      padding: 7px 10px;
+      border-radius: 8px;
+      background: var(--soft-red);
+      color: var(--blood);
+      font-size: 13px;
+      font-weight: 850;
+    }
+
+    .links a:hover {
+      background: var(--blood);
+      color: white;
+    }
+
+    .lesson-table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border: 1px solid rgba(24,33,47,.1);
+      border-radius: 8px;
+      background: white;
+      box-shadow: 0 10px 30px rgba(49,37,26,.06);
+    }
+
+    .lesson-table th,
+    .lesson-table td {
+      padding: 15px 16px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .lesson-table th {
+      background: #2f3d4f;
+      color: white;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    .lesson-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .lesson-table td:first-child {
+      color: var(--blood);
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .question-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .question {
+      min-height: 180px;
+      padding: 20px;
+      border: 1px solid rgba(24,33,47,.08);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .question b {
+      color: var(--teal);
+    }
+
+    .source-band {
+      display: grid;
+      grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+      gap: 24px;
+      align-items: start;
+      background: #172033;
+      color: white;
+    }
+
+    .source-band h2 {
+      color: white;
+    }
+
+    .source-band p {
+      color: #c9d5e6;
+      margin: 14px 0 0;
+    }
+
+    .source-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .source-list a {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 8px;
+      background: rgba(255,255,255,.07);
+      color: white;
+      font-weight: 800;
+    }
+
+    .source-list span {
+      color: #f4c76d;
+      white-space: nowrap;
+    }
+
+    footer {
+      padding: 28px clamp(18px, 5vw, 74px) 42px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 650;
+      background: #fff;
+    }
+
+    @media (max-width: 980px) {
+      .hero,
+      .video-wrap,
+      .source-band {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .concept-grid,
+      .resource-grid,
+      .question-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .timeline {
+        grid-template-columns: 1fr;
+      }
+
+      .step {
+        min-height: auto;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .step:last-child {
+        border-bottom: 0;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav {
+        justify-content: flex-start;
+      }
+
+      .fact-strip,
+      .concept-grid,
+      .resource-grid,
+      .question-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .section-head p {
+        margin-top: 12px;
+      }
+
+      .lesson-table {
+        display: block;
+        overflow-x: auto;
+      }
+
+      .source-list a {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      臺北市麗山高中生物科
+      <small>林獻升老師製作｜諾貝爾生醫獎教學素材</small>
+    </div>
+    <nav class="nav" aria-label="頁面導覽">
+      <a href="#concept">核心概念</a>
+      <a href="#video">原始影片</a>
+      <a href="#resources">素材總覽</a>
+      <a href="#assessment">評量設計</a>
+      <a href="#sources">外部連結</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">資料夾主題：2020 諾貝爾生醫獎｜C 型肝炎病毒</p>
+        <h1>2020諾貝爾生醫獎_C型肝炎病毒</h1>
+        <p class="subtitle">
+          本頁依據資料夾內的教師版、學生版、科普文章、補充資料、評量試卷、解題簡報、資訊圖與影片整理成完整教學入口。
+          課程主軸聚焦 <strong>Harvey J. Alter、Michael Houghton、Charles M. Rice 發現 C 型肝炎病毒</strong> 的科學歷程，帶學生理解 RNA 病毒、血液傳染、抗原抗體反應與現代病毒學研究方法。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#resources">進入教學素材</a>
+          <a class="button secondary" href="#lesson">查看課程流程</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure class="poster">
+          <img src="assets_教學網頁/2020諾貝爾生醫獎＿資訊圖.jpg" alt="2020 諾貝爾生醫獎 C 型肝炎病毒資訊圖預覽">
+        </figure>
+        <div class="fact-strip" aria-label="單元重點">
+          <div class="fact"><b>1970s</b><span>輸血後非 A 非 B 肝炎成為醫學難題</span></div>
+          <div class="fact"><b>1989</b><span>以病人抗體篩出 HCV 病毒片段</span></div>
+          <div class="fact"><b>RNA</b><span>高突變率解釋慢性感染與疫苗挑戰</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="concept">
+      <div class="section-head">
+        <h2>核心概念地圖</h2>
+        <p>把諾貝爾獎新聞轉化為高中生物課可操作的概念鏈：病毒構造、遺傳物質、免疫辨識、傳染途徑、科學證據與公共衛生。</p>
+      </div>
+      <div class="concept-grid">
+        <article class="concept">
+          <span class="num">1</span>
+          <h3>沉默的肝臟殺手</h3>
+          <p>C 型肝炎常在感染初期沒有明顯症狀，卻可能逐步造成慢性肝炎、肝硬化與肝癌，適合用來討論篩檢與公共衛生。</p>
+        </article>
+        <article class="concept">
+          <span class="num">2</span>
+          <h3>RNA 病毒與高變異</h3>
+          <p>HCV 屬 RNA 病毒，複製錯誤率高，基因型與抗原變化讓免疫逃脫與疫苗開發變得困難。</p>
+        </article>
+        <article class="concept">
+          <span class="num">3</span>
+          <h3>抗原抗體的釣魚策略</h3>
+          <p>研究者利用病人血清中的抗體辨識病毒蛋白，從表現庫中找出病毒線索，是免疫學與分子生物學結合的典範。</p>
+        </article>
+        <article class="concept">
+          <span class="num">4</span>
+          <h3>從發現到可治療</h3>
+          <p>HCV 的發現讓血液篩檢、診斷工具與直接作用抗病毒藥物得以發展，顯示基礎研究如何改變臨床醫療。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="video">
+      <div class="section-head">
+        <h2>原始影片與導看片段</h2>
+        <p>可作為課堂引起動機，也可搭配學生版學習單進行觀看、摘要、提問與概念整理。</p>
+      </div>
+      <div class="video-wrap">
+        <video controls preload="metadata" src="../科學影片/2020諾貝爾生醫獎_480p.mp4"></video>
+        <aside class="video-note">
+          <h3>建議觀看任務</h3>
+          <ul>
+            <li>找出 C 型肝炎被稱為「非 A 非 B 肝炎」的原因。</li>
+            <li>說明三位得主各自提供了哪一段關鍵證據。</li>
+            <li>比較 HCV、HBV 與 HIV 的傳染途徑與預防策略。</li>
+            <li>連結抗原抗體反應、B 細胞、漿細胞與毒殺型 T 細胞。</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>發現 C 型肝炎病毒的證據鏈</h2>
+        <p>這段科學史最適合訓練學生看懂「研究問題如何被縮小」以及「證據如何逐步排除其他解釋」。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <time>1970s</time>
+          <h3>輸血後肝炎仍大量發生</h3>
+          <p>Alter 證明許多輸血後肝炎既不是 A 型，也不是 B 型，指出還有未知病原存在。</p>
+        </article>
+        <article class="step">
+          <time>排除</time>
+          <h3>非 A 非 B 肝炎</h3>
+          <p>血清學與臨床觀察讓問題從「肝炎」縮小成一種可經血液傳播的未知病毒。</p>
+        </article>
+        <article class="step">
+          <time>1989</time>
+          <h3>抗體篩選病毒片段</h3>
+          <p>Houghton 團隊與郭勁宏等人利用患者抗體，在表現庫中找出病毒蛋白線索並命名 HCV。</p>
+        </article>
+        <article class="step">
+          <time>1990s</time>
+          <h3>感染性 RNA 複製證據</h3>
+          <p>Rice 以病毒基因體與感染性克隆建立因果證據，補上「病毒造成疾病」的關鍵拼圖。</p>
+        </article>
+        <article class="step">
+          <time>2020</time>
+          <h3>諾貝爾獎肯定</h3>
+          <p>發現 HCV 使血液篩檢、診斷與治療大幅進步，也成為現代病毒學與醫學轉譯的代表案例。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="lesson">
+      <div class="section-head">
+        <h2>建議教學流程</h2>
+        <p>可安排為一到兩節課，也可拆成「影片導讀、概念講解、閱讀理解、評量回饋」四段式活動。</p>
+      </div>
+      <table class="lesson-table">
+        <thead>
+          <tr>
+            <th>課程段落</th>
+            <th>教學任務</th>
+            <th>可使用素材</th>
+            <th>學生產出</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>引起動機</td>
+            <td>播放原始影片，提出「為什麼輸血後還會發生未知肝炎？」</td>
+            <td>科學影片、資訊圖</td>
+            <td>影片重點三句摘要</td>
+          </tr>
+          <tr>
+            <td>概念建構</td>
+            <td>說明 RNA 病毒、傳染途徑、抗原抗體與免疫細胞分工。</td>
+            <td>教師版、科普簡報、補充資料</td>
+            <td>HCV 概念圖</td>
+          </tr>
+          <tr>
+            <td>閱讀探究</td>
+            <td>閱讀科普文章，分析郭勁宏與 Houghton 團隊的研究策略。</td>
+            <td>科普文章、學生版學習單</td>
+            <td>研究證據鏈排序</td>
+          </tr>
+          <tr>
+            <td>評量回饋</td>
+            <td>完成綜合評量，討論抗體篩選、cDNA 表現庫與 ALT 數據判讀。</td>
+            <td>評量試卷、解題簡報</td>
+            <td>錯題訂正與一句話反思</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="resources">
+      <div class="section-head">
+        <h2>教學素材總覽</h2>
+        <p>所有連結皆保留原始檔案格式，方便直接投影、下載、列印、修改或作為學生自主學習入口。</p>
+      </div>
+      <div class="resource-grid">
+        <article class="resource">
+          <img class="thumb" src="assets_教學網頁/2020諾貝爾生醫獎：C型肝炎病毒 (教師版).jpg" alt="教師版教材預覽">
+          <div class="resource-body">
+            <div class="tag-row"><span class="tag">教師版</span><span class="tag">教案</span><span class="tag">解析</span></div>
+            <h3>教師版教材</h3>
+            <p>整合諾貝爾獎背景、病毒學概念、免疫機制與題目解析，是上課主軸與教師備課核心文件。</p>
+            <div class="links"><a href="https://drive.google.com/file/d/11nnqEjzkPirxmqYFzGR19fqH4Er0ynLl/view?usp=sharing">PDF</a><a href="https://drive.google.com/file/d/1JRKg6DoYHhnLpLmNVKU7s01LFlaNU4hy/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+
+        <article class="resource">
+          <img class="thumb" src="assets_教學網頁/2020諾貝爾生醫獎：C型肝炎病毒 (學生版).jpg" alt="學生版學習單預覽">
+          <div class="resource-body">
+            <div class="tag-row"><span class="tag">學生版</span><span class="tag">學習單</span><span class="tag">閱讀理解</span></div>
+            <h3>學生版學習單</h3>
+            <p>適合搭配影片與科普文章，讓學生從傳染途徑、病毒特性與免疫反應中建立完整概念。</p>
+            <div class="links"><a href="https://drive.google.com/file/d/1sXQ216gsFeYrSaF-nJVvPe2L1398O9E0/view?usp=sharing">PDF</a><a href="https://drive.google.com/file/d/1jcJhhaiJAvscqv-whRodja5O3xd_eOW_/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+
+        <article class="resource">
+          <img class="thumb" src="assets_教學網頁/2020諾貝爾生醫獎＿資訊圖.jpg" alt="資訊圖預覽">
+          <div class="resource-body">
+            <div class="tag-row"><span class="tag">資訊圖</span><span class="tag">視覺化</span><span class="tag">投影</span></div>
+            <h3>諾貝爾獎資訊圖</h3>
+            <p>以視覺方式整理得獎者、病毒發現歷程與 C 型肝炎重點，可作為課堂快速導覽。</p>
+            <div class="links"><a href="https://drive.google.com/file/d/1PjDTJuQ5Q7lUFPjLTG1SRojEFj9OzRhi/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+
+        <article class="resource">
+          <img class="thumb" src="assets_教學網頁/科普文章__2020諾貝爾生物醫學獎＿科普文章.jpg" alt="科普文章預覽">
+          <div class="resource-body">
+            <div class="tag-row"><span class="tag">科普文章</span><span class="tag">閱讀</span><span class="tag">素養</span></div>
+            <h3>科普文章</h3>
+            <p>補足科學史、臺灣科學家郭勁宏的貢獻，以及 HCV 發現如何連結醫療與公共衛生。</p>
+            <div class="links"><a href="https://drive.google.com/file/d/1F-PqnCLPQXvSbm_aEg6t1uNOPq0f1A44/view?usp=sharing">PDF</a><a href="https://drive.google.com/file/d/17YOjbO9aaR0thLVx-9tvUCSdS6GbHpjC/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+
+        <article class="resource">
+          <img class="thumb" src="assets_教學網頁/科普文章__2020諾貝爾生物醫學獎＿科普簡報.jpg" alt="科普簡報預覽">
+          <div class="resource-body">
+            <div class="tag-row"><span class="tag">簡報</span><span class="tag">課堂講解</span><span class="tag">科普</span></div>
+            <h3>科普簡報</h3>
+            <p>將 C 型肝炎病毒、得獎研究與醫學影響轉為投影片，適合教師講解或學生報告。</p>
+            <div class="links"><a href="https://drive.google.com/file/d/1MEFmhppU03lKgnAuO4WHsM05D5tCPE6v/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+
+        <article class="resource">
+          <img class="thumb" src="assets_教學網頁/補充文章__2020諾貝爾生醫獎＿補充資料.jpg" alt="補充資料預覽">
+          <div class="resource-body">
+            <div class="tag-row"><span class="tag">補充文章</span><span class="tag">延伸</span><span class="tag">分子生物</span></div>
+            <h3>補充資料</h3>
+            <p>延伸介紹病毒遺傳物質、表現庫、抗體篩選與研究方法，適合高成就學生或探究活動。</p>
+            <div class="links"><a href="https://drive.google.com/file/d/1oQ4FF4eA8bGaVxljxXzFOJt3EaGpBQsp/view?usp=sharing">PDF</a><a href="https://drive.google.com/file/d/107b9p6b7OUQA9mz_z1mBgK1LDQFHd2RW/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+
+        <article class="resource">
+          <img class="thumb" src="assets_教學網頁/評量試卷__C型肝炎與免疫機制_綜合評量.jpg" alt="綜合評量預覽">
+          <div class="resource-body">
+            <div class="tag-row"><span class="tag">考卷</span><span class="tag">評量</span><span class="tag">素養題</span></div>
+            <h3>C 型肝炎與免疫機制綜合評量</h3>
+            <p>包含單選、多選、閱讀理解與資料判讀，檢核學生對病毒、免疫與科學研究的整合能力。</p>
+            <div class="links"><a href="https://drive.google.com/file/d/19WhdN8Rx75gdGGj_P0KSBsa911yVNucz/view?usp=sharing">PDF</a><a href="https://drive.google.com/file/d/1yL3S7GI-3i7th9Z5ZutNSbtbU8g8SUBY/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+
+        <article class="resource">
+          <img class="thumb" src="assets_教學網頁/評量試卷__C型肝炎與免疫機制_解題簡報.jpg" alt="解題簡報預覽">
+          <div class="resource-body">
+            <div class="tag-row"><span class="tag">詳解</span><span class="tag">簡報</span><span class="tag">訂正</span></div>
+            <h3>考題詳解簡報</h3>
+            <p>逐題說明解題關鍵，適合課堂檢討、學生自學訂正與段考前複習。</p>
+            <div class="links"><a href="https://drive.google.com/file/d/13QAfoaUr_oWvFvo_7zYjc2aaArA9AdZw/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+
+        <article class="resource">
+          <img class="thumb" src="assets_教學網頁/2020諾貝爾生醫獎＿資訊圖.jpg" alt="影片素材預覽">
+          <div class="resource-body">
+            <div class="tag-row"><span class="tag">影片</span><span class="tag">原始素材</span><span class="tag">MP4</span></div>
+            <h3>科學影片</h3>
+            <p>可直接播放資料夾內影片，也可作為翻轉教室預習素材，讓學生先理解研究故事再進入概念活動。</p>
+            <div class="links"><a href="https://drive.google.com/file/d/1S7xf2mYSLQYT8vfPfW37Bl95VvuKDIl3/view?usp=sharing">MP4</a><a href="#video">頁內播放</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <div class="section-head">
+        <h2>可延伸的評量重點</h2>
+        <p>依照資料夾內試卷與詳解簡報整理出課堂可追問的六個核心能力，方便命題、補救教學或小組討論。</p>
+      </div>
+      <div class="question-grid">
+        <article class="question"><h3><b>病毒比較</b>：HCV、HBV、HIV</h3><p>比較三者的遺傳物質、傳染途徑、慢性感染與預防方法，訓練學生不只背誦名稱。</p></article>
+        <article class="question"><h3><b>免疫辨識</b>：抗原與抗體</h3><p>說明抗體如何辨識特定病毒蛋白，並連結 B 細胞、漿細胞與記憶細胞。</p></article>
+        <article class="question"><h3><b>細胞免疫</b>：毒殺型 T 細胞</h3><p>討論受感染細胞如何呈現抗原，以及毒殺型 T 細胞如何清除被感染細胞。</p></article>
+        <article class="question"><h3><b>研究方法</b>：cDNA 表現庫</h3><p>從 RNA 反轉錄成 cDNA，再利用細菌表現蛋白質，理解分子生物學工具如何找出未知病毒。</p></article>
+        <article class="question"><h3><b>數據判讀</b>：ALT 與肝功能</h3><p>藉由肝功能指標與感染時間序列，推論病毒感染、免疫反應與肝細胞損傷之間的關係。</p></article>
+        <article class="question"><h3><b>科學社群</b>：諾貝爾獎與合作</h3><p>討論三人得獎限制、郭勁宏的貢獻，以及科學發現如何依賴跨團隊累積證據。</p></article>
+      </div>
+    </section>
+
+    <section id="sources" class="source-band">
+      <div>
+        <h2>外部原始資料連結</h2>
+        <p>本頁主要根據資料夾內教材建構，並補上諾貝爾獎官方來源，方便學生或教師追溯原始背景。</p>
+      </div>
+      <div class="source-list">
+        <a href="https://www.nobelprize.org/prizes/medicine/2020/summary/" target="_blank" rel="noreferrer">Nobel Prize 2020 Physiology or Medicine Summary <span>官方摘要</span></a>
+        <a href="https://www.nobelprize.org/prizes/medicine/2020/press-release/" target="_blank" rel="noreferrer">The Nobel Assembly Press Release <span>新聞稿</span></a>
+        <a href="https://www.nobelprize.org/prizes/medicine/2020/advanced-information/" target="_blank" rel="noreferrer">Scientific Background: Hepatitis C Virus <span>進階資料</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    臺北市麗山高中生物科林獻升老師製作。教材內容與資料夾來源標示為 2020 諾貝爾生醫獎 C 型肝炎病毒。
+  </footer>
+</body>
+</html>
